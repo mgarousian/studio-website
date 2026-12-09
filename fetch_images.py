@@ -26,7 +26,7 @@ def local_path(url):
 
 
 def main():
-    ok = fail = 0
+    ok = fail = streak = 0
     for folder, _, files in os.walk(CONTENT):
         for name in files:
             if not name.endswith(".md"):
@@ -39,12 +39,18 @@ def main():
                     os.makedirs(os.path.dirname(dest), exist_ok=True)
                     try:
                         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-                        with urllib.request.urlopen(req, timeout=30) as r, open(dest, "wb") as f:
+                        with urllib.request.urlopen(req, timeout=15) as r, open(dest, "wb") as f:
                             f.write(r.read())
                         ok += 1
+                        streak = 0
+                        print("✓", url, flush=True)
                     except Exception as e:
-                        print("✗", url, e)
+                        print("✗", url, e, flush=True)
                         fail += 1
+                        streak += 1
+                        if streak >= 5 and ok == 0:
+                            print("سرور در دسترس نیست؛ دانلود متوقف شد.", flush=True)
+                            return
                         continue
                 text = text.replace(url, web)
             open(path, "w", encoding="utf-8").write(text)
