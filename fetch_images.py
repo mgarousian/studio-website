@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, "content")
 MEDIA = os.path.join(ROOT, "static")
 PREFIX = "https://garousian.ir/media/"
-URL_RE = re.compile(re.escape(PREFIX) + r"[^)\s\"']+")
+URL_RE = re.compile(re.escape(PREFIX) + r"(?:[^()\s\"']|\([^()\s\"']*\))+")
 
 
 def local_path(url):
