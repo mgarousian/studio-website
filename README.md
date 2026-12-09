@@ -82,7 +82,14 @@ python3 build.py
 
 ## انتشار
 
-محتوای پوشه‌ی `public/` را روی هر هاست استاتیکی بگذارید (GitHub Pages، Netlify، Cloudflare Pages یا یک هاست معمولی).
+با هر push روی `main`، فایل `.github/workflows/deploy.yml` سایت را می‌سازد و روی GitHub Pages منتشر می‌کند
+(اگر تصویری هنوز از garousian.ir لود شود، اول دانلودش می‌کند و در ریپو کامیت می‌کند):
+
+https://mgarousian.github.io/studio-website/
+
+برای فعال شدن، یک بار در Settings → Pages، گزینه‌ی Source را روی **GitHub Actions** بگذارید.
+
+محتوای پوشه‌ی `public/` را روی هر هاست استاتیک دیگری هم می‌شود گذاشت.
 
 ---
 
