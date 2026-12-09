@@ -1,0 +1,96 @@
+:root {
+  --text: #161616;
+  --muted: #8a8a8a;
+  --line: #ececec;
+  --accent: #161616;
+  --width: 680px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: Vazirmatn, Tahoma, system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.95;
+}
+
+a { color: inherit; text-decoration-color: #c9c9c9; text-underline-offset: 4px; }
+a:hover { text-decoration-color: currentColor; }
+
+header.site, main, footer.site {
+  max-width: var(--width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header.site {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 40px;
+  padding-bottom: 56px;
+}
+.brand { font-weight: 700; text-decoration: none; }
+header.site nav a { margin-right: 22px; text-decoration: none; color: var(--muted); }
+header.site nav a:hover, header.site nav a.active { color: var(--text); }
+
+h1 { font-size: 30px; line-height: 1.5; margin: 0 0 8px; font-weight: 800; }
+h2 { font-size: 15px; font-weight: 600; color: var(--muted); margin: 48px 0 12px; }
+
+.intro p { font-size: 21px; line-height: 2; margin: 0; }
+
+/* فهرست‌ها */
+.list { list-style: none; margin: 0; padding: 0; }
+.list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.list li a { text-decoration: none; font-weight: 500; }
+.list li a:hover { text-decoration: underline; }
+.list li span, .list li time { color: var(--muted); font-size: 14px; white-space: nowrap; }
+.list li span { white-space: normal; text-align: left; }
+
+/* صفحه‌ی نوشته و پروژه */
+header.entry { margin-bottom: 36px; }
+.subtitle { color: var(--muted); margin: 0 0 4px; font-size: 18px; }
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+figure { margin: 28px 0; }
+figure img, .prose img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+figure.cover { margin-top: 28px; }
+
+.prose h2 { font-size: 22px; color: var(--text); font-weight: 700; margin: 44px 0 6px; }
+.prose h3 { font-size: 19px; margin: 40px 0 4px; font-weight: 700; }
+.prose h4 { font-size: 17px; margin: 28px 0 4px; font-weight: 700; }
+.prose p { margin: 0 0 18px; }
+.prose ul, .prose ol { padding-right: 22px; margin: 0 0 18px; }
+.prose hr { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
+
+.visit, .back { margin-top: 48px; }
+.visit a, .back a { color: var(--muted); text-decoration: none; }
+.visit a:hover, .back a:hover { color: var(--text); }
+
+footer.site {
+  margin-top: 96px;
+  padding-top: 24px;
+  padding-bottom: 48px;
+  color: var(--muted);
+  font-size: 13px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  header.site { padding-top: 28px; padding-bottom: 40px; }
+  .intro p { font-size: 19px; }
+  .list li { flex-direction: column; gap: 2px; }
+  .list li span { text-align: right; }
+}
