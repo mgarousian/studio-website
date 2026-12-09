@@ -1,7 +1,7 @@
 ---
 title: طراحی وب سایت تیفای
 subtitle: خالق کسب و کارهای موفق
-cover: https://garousian.ir/media/projects/TFI/tfi-pages-01.jpg
+cover: /media/projects/TFI/tfi-pages-01.jpg
 website: https://www.tfi.ir/en/
 order: 98
 featured: false
@@ -14,56 +14,56 @@ featured: false
 تیفای در اولین نگاه
 
 ایرانی اما مینیمال و مدرن بودن، ویژگی‌ای است که وقتی وارد ساختمان تیفای می‌شویم به وضوح احساس می‌کنیم. برای طراحی صفحه‌ی اول وب‌سایت هم تصمیم‌مان بر این شد که فضایی به وجود بیاوریم که این ویژگی مهم را کاملا به تصویر بکشد؛ پس صفحه‌ی اول را تصویرمحور طراحی کردیم که نمایی کلی از ساختمان تیفای را به کاربر نشان بدهد و در کنار آن، از المان‌ها، انیمیشن‌ها، رنگ‌ها اشکال دقیق و منظمی استفاده کردیم که مدرن و مینیمال بودن را در ذهن تداعی کنند.
-![](https://garousian.ir/media/projects/TFI/tfi-imac.jpg)
+![](/media/projects/TFI/tfi-imac.jpg)
 
 ### رویاها، رویا نمی‌مانند
 
 شعار فارسی تیفای
 
 شعار انگلیسی تیفای این بود: “Dreams Work”. ما باید یک معادل فارسی‌ برای این جمله پیشنهاد می‌کردیم که هماهنگی معنایی درستی با آن داشته باشد و لزوما ترجمه‌ای کاملا لغوی نباشد. بعد از چند پیشنهاد، در آخر، شعار «رویاها، رویا نمی‌مانند» انتخاب شد.
-![](https://garousian.ir/media/projects/TFI/two-languages.jpg)
+![](/media/projects/TFI/two-languages.jpg)
 
 ### هم فارسی، هم انگلیسی
 
 یک سایت دو زبانه
 
 وب‌سایت تیفای دنیایی دو زبانه است. هم فارسی‌زبان‌ها می‌توانند خوب با آن آشنا شوند و هم کسانی که فارسی نمی‌دانند یا خارج از مرزهای کشورمان هستند.
-![](https://garousian.ir/media/projects/TFI/tfi-farsi.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-eng.jpg)
+![](/media/projects/TFI/tfi-farsi.jpg)
+![](/media/projects/TFI/tfi-eng.jpg)
 
 ### باز هم مینیمال و مدرن
 
 وقتی پای آیکون‌ها وسط می‌آید
 
 تیفای نیاز داشت که در بعضی از قسمت‌های وب‌سایت، ویژگی‌های اصلی‌ترش باز هم به شکلی کاملا مختصر و مفید، نمایش داده شوند، ما هم برای این کار تصمیم گرفتیم که آیکون‌هایی را طراحی کنیم که هم‌چنان مینیمال و مدرن بودنِ فضای تیفای را در خود داشته باشند و اصلی‌ترین ویژگی‌ها را نکته‌وار و بسیار مختصر به کاربر بشناسانند.
-![](https://garousian.ir/media/projects/TFI/tfi-icons.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-slider-01.jpg)
+![](/media/projects/TFI/tfi-icons.jpg)
+![](/media/projects/TFI/tfi-slider-01.jpg)
 
 ### از تصویر تا متن
 
 عکاسی، فیلم‌برداری، کپی‌رایتینگ
 
 شاید مثبت‌ترین نکته در همکاری ما با تیفای این بود که از طراحی تا پیاده‌سازی و تولید محتوا را به دستان ما سپردند و ما توانستیم در پایان، یک کار شسته رفته و تمیز ارائه بدهیم. عکاسی، فیلم‌برداری و تولید محتوای متنی بخش‌های مختلف وب‌سایت، یکی از لذت‌بخش‌ترین کارهایی بودند که انجام دادیم و بازخوردهای بسیار خوبی هم دریافت کردیم.
-![](https://garousian.ir/media/projects/TFI/tfi-gallery.jpg)
+![](/media/projects/TFI/tfi-gallery.jpg)
 
 ### تیفای در یک نگاه
 
 صفحات مختلف وب‌سایت تیفای
 
 تیفای دارای صفحات مختلفی است که تک تک آن‌ها را به شکلی طراحی کردیم که چندین بلاک از محتوا داشته باشند و به ترتیب به معرفی تیفای، محیط کار و فرهنگ کاری، فرصت‌های شغلی، وبلاگ، کسب و کارها و سرمایه‌گذاری بپردازند. در پایان هر صفحه هم کاربر با یک CTA یا Call To Action به صفحه‌ی بعدی هدایت می‌شود و به این ترتیب به راحتی می‌تواند تمام صفحات وب‌سایت را ببیند.
-![](https://garousian.ir/media/projects/TFI/tfi-pages-01.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-pages-02.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-pages-03.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-pages-04.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-pages-05.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-pages-06.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-pages-07.jpg)
-![](https://garousian.ir/media/projects/TFI/tfi-pages-08.jpg)
+![](/media/projects/TFI/tfi-pages-01.jpg)
+![](/media/projects/TFI/tfi-pages-02.jpg)
+![](/media/projects/TFI/tfi-pages-03.jpg)
+![](/media/projects/TFI/tfi-pages-04.jpg)
+![](/media/projects/TFI/tfi-pages-05.jpg)
+![](/media/projects/TFI/tfi-pages-06.jpg)
+![](/media/projects/TFI/tfi-pages-07.jpg)
+![](/media/projects/TFI/tfi-pages-08.jpg)
 
 ### طراحی واکنش‌گرا یا Responsive
 
 به اندازه‌ی ظرف شما
 
 تیفای را می‌توانید در هر دستگاه و هر اندازه‌ای، با شکل و شمایل درست و کیفیت واقعی ببینید و گشت و گذارتان را در این دنیای مدرن ادامه دهید.
-![](https://garousian.ir/media/projects/TFI/tfi-mobile-view.jpg)
+![](/media/projects/TFI/tfi-mobile-view.jpg)
 [مشاهده وب‌سایت](https://www.tfi.ir/en/)

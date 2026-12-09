@@ -1,7 +1,7 @@
 ---
 title: طراحی وب سایت کوک
 subtitle: یک سایت شور و شیرین
-cover: https://garousian.ir/media/projects/cook/Cook-01.jpg
+cover: /media/projects/cook/Cook-01.jpg
 website: http://cookiran.ir/
 order: 95
 featured: false
@@ -16,7 +16,7 @@ featured: false
 دنیای رنگ‌های خوشمزه! اینجا در صفحۀ اول وبسایت کوک باید کاری می‌کردیم تا مزه‌ها از پشتِ مانیتور هم حس شوند. مزۀ قهوه، غذا، شیرینی و شورینی.
 
 این جهانِ رنگارنگ بدونِ جلوه‌ای واقعی بی‌معنا به‌نظر می‌رسید. تلاش کردیم احساس واقعی‌ای که در کوک تجربه می‌شود در صفحۀ نخست قابل دریافت باشد. با طراحی ساده اما باوقار بخش‌ها، چیدمان و دسترسی‌های آسان به هدف‌مان نزدیک‌تر شدیم.
-![](https://garousian.ir/media/projects/cook/cook-imac_preview.png)
+![](/media/projects/cook/cook-imac_preview.png)
 
 ### چه رنگ‌هایی انتخاب کردیم
 
@@ -25,29 +25,29 @@ Tasty Colors Of Cook
 رنگ‌ها نه فقط جزئی از ابزار کار ما، که بخشی از هویت محصول و برند کوک محسوب می‌شدند. باید به رنگ‌هایی می‌رسیدیم که حس خوب برندِ کوک را منتقل کند. شادابی، احساسِ اطمینان‌خاطر و حسِ گرما و خوشی را پیش‌فرض قرار دادیم و به رنگ‌هایی فکر کردیم که منتقل‌کنندۀ دقیق احساساتی که فرض کردیم هستند.
 
 حالا با یک کوکِ شاد مواجهیم که همیشه می‌توان روی خوبی‌اش حساب کرد!
-![](https://garousian.ir/media/projects/cook/cook-collor_pallet.jpg)
+![](/media/projects/cook/cook-collor_pallet.jpg)
 
 ### فانتری‌های کوچولوی خوردنی
 
 کوک محصولات متنوعی دارد، خوراکی‌ها و مزه‌های متنوعی که به‌سختی میتوان ردشان کرد. برای وسوسۀ بیشترِ بیننده آیکون‌های اختصاصی محصولات را طراحی کردیم: چیزهای کوچکِ خوردنی که دیدشان هم سرخوشی می‌آورد.
 
 خودتان نگاه کنید، این شکل‌های فانتزیِ کوچولو به‌تنهایی خوردنی به‌نظر نمی‌رسند؟
-![](https://garousian.ir/media/projects/cook/icon/cook-icon-02.png)
+![](/media/projects/cook/icon/cook-icon-02.png)
 
  شورینی
-![](https://garousian.ir/media/projects/cook/icon/cook-icon-03.png)
+![](/media/projects/cook/icon/cook-icon-03.png)
 
  کوکلوچه
-![](https://garousian.ir/media/projects/cook/icon/cook-icon-04.png)
+![](/media/projects/cook/icon/cook-icon-04.png)
 
  پایکوک
-![](https://garousian.ir/media/projects/cook/icon/cook-icon-05.png)
+![](/media/projects/cook/icon/cook-icon-05.png)
 
  کیکوک
-![](https://garousian.ir/media/projects/cook/icon/cook-icon-06.png)
+![](/media/projects/cook/icon/cook-icon-06.png)
 
  کوکینی
-![](https://garousian.ir/media/projects/cook/icon/cook-icon-07.png)
+![](/media/projects/cook/icon/cook-icon-07.png)
 
  دسر
 
@@ -56,18 +56,18 @@ Tasty Colors Of Cook
 وقتی چیزی هوس کردیم بدترین اتفاق سردرگمی‌ست. در وبسایت کوک هر چیزی را طوری در دسترس قرار دادیم که سریع و سرراست پیدا شود.
 
 همیشه یکی از چالش‌های کاربران با وب‌سایت‌های فروش مواد غذایی گشتن و پیدا نکردن است. در کوک چیزی را که دنبالش هستید پیدا می‌کنید چون همه‌چیز سرِ جای خودش است. مهمتر اینکه: هیچ خوراکی دلچسبی از نظر دور نیست.
-![](https://garousian.ir/media/projects/cook/cook-product_navigation.jpg)
+![](/media/projects/cook/cook-product_navigation.jpg)
 
 ### سیر و سیاحت در دنیای رنگ‌های خوشمزه!
 
 از سیر و سیاحت در کوک لذت ببرید، آسان انتخاب کنید، راحت پیدا کنید. این نتیجۀ تکمیلِ چرخۀ سادۀ دقت است! کوک برای مشتریانش ارزش قائل است و ما کمک کردیم حس احترام به‌خوبی به کاربران وبسایت کوک منتقل شود.
-![](https://garousian.ir/media/projects/cook/pages/Cook-pages-03.jpg)
-![](https://garousian.ir/media/projects/cook/pages/Cook-pages-01.jpg)
-![](https://garousian.ir/media/projects/cook/pages/Cook-pages-04.jpg)
-![](https://garousian.ir/media/projects/cook/pages/Cook-pages-05.jpg)
+![](/media/projects/cook/pages/Cook-pages-03.jpg)
+![](/media/projects/cook/pages/Cook-pages-01.jpg)
+![](/media/projects/cook/pages/Cook-pages-04.jpg)
+![](/media/projects/cook/pages/Cook-pages-05.jpg)
 
 ### طراحی واکنشگرا یا Responsive
 
 با هر دستگاه و هر رزولیشنی کوک همچنان همان دنیای رنگارنگ خوشمزه است! امتحانش کنید.
-![](https://garousian.ir/media/projects/cook/cook-responsive.jpg)
+![](/media/projects/cook/cook-responsive.jpg)
 [مشاهده وب‌سایت](http://cookiran.ir/)

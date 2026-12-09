@@ -1,7 +1,7 @@
 ---
 title: طراحی وب سایت اسپارد
 subtitle: اولین سرویس هوشمند ارائه‌ی خدمات حرفه‌ای نظافت
-cover: https://garousian.ir/media/projects/Espard/espard-home-01.jpg
+cover: /media/projects/Espard/espard-home-01.jpg
 website: https://www.espard.com/
 order: 99
 featured: false
@@ -14,39 +14,39 @@ featured: false
 اسپارد در اولین نگاه
 
 برای طراحی صفحه‌ی اول اسپارد به این فکر کردیم که چه‌قدر خوب می‌شود اگر حس شادابی تمیز و مرتب بودن در همان نگاه اول به کاربر منتقل شود. بنابراین هدف را همین قرار دادیم و کار را شروع کردیم. در بخش اول یک گوشی هوشمند را که اپلیکیشن اسپارد در پس زمینه‌ی آن قرار دارد می‌بینید که در امواجی آبی رنگ شناور است و اجزای اصلی خانه که همیشه نیاز به نظافت دارند، اطرافش در گردش هستند. پس حالا معلوم می‌شود که ما کجا هستیم و قرار است با چه خدماتی سر و کار داشته باشیم. برای بخش‌های بعدی صفحه‌ی اول هم با توجه به موضوعیت خاص‌شان تصویرسازی‌ انجام دادیم.
-![](https://garousian.ir/media/projects/Espard/espard-imac.jpg)
+![](/media/projects/Espard/espard-imac.jpg)
 
 ### پر از رنگ و شادابی
 
 تصویرسازی بخش مزایای اسپارد
 
 دلمان می‌خواست در همه‌جای اسپارد تمیزی و خوشرنگ و لعاب بودن موج بزند. بنابراین در بخش مزایای استفاده از اسپارد، خانه‌ای طراحی کردیم که انگار همین حالا دستی به سر و رویش کشیده شده و حسابی مرتب و تمیز است. برای نشان دادن حس شادابی خانه از رنگ‌های متناسب استفاده کردیم و در کنارش هم انیمیشن‌های جزئی و بامزه‌ای مثل تکان خوردن پاندول ساعت و زنگ خوردن و لرزیدن تلفن اضافه کردیم.
-![](https://garousian.ir/media/projects/Espard/espard-illustration1.jpg)
+![](/media/projects/Espard/espard-illustration1.jpg)
 
 ### یک فانتزی دوست‌داشتنی
 
 تصویرسازی بخش دانلود اپلیکیشن
 
 در بخش دانلود اپلیکیشن هم تصویری طراحی کردیم که در آن یک تلفن همراه خیلی بزرگ کنار ابزار نظافت و زیباسازی منزل قرار گرفته و صفحات اپلیکیشن اسپارد پشت سر هم از داخلش رد می‌شوند و امکانات مختلف آن را نشان می‌دهند.
-![](https://garousian.ir/media/projects/Espard/espard-illustration2.jpg)
+![](/media/projects/Espard/espard-illustration2.jpg)
 
 ### اسپارد در یک نگاه
 
 صفحات مختلف وب‌سایت اسپارد
 
 این‌جا می‌توانید در دنیای سرشار از تمیزی اسپارد شناور شوید و در یک نگاه، گشتی در تمام صفحات آن بزنید. از بلاگ گرفته تا صفحه‌ی ثبت‌نام متخصصین و تماس و دیگر صفحات آن.
-![](https://garousian.ir/media/projects/Espard/espard-pages-05.jpg)
-![](https://garousian.ir/media/projects/Espard/espard-pages-04.jpg)
-![](https://garousian.ir/media/projects/Espard/espard-pages-01.jpg)
-![](https://garousian.ir/media/projects/Espard/espard-pages-07.jpg)
-![](https://garousian.ir/media/projects/Espard/espard-pages-06.jpg)
-![](https://garousian.ir/media/projects/Espard/espard-pages-03.jpg)
-![](https://garousian.ir/media/projects/Espard/espard-pages-02.jpg)
+![](/media/projects/Espard/espard-pages-05.jpg)
+![](/media/projects/Espard/espard-pages-04.jpg)
+![](/media/projects/Espard/espard-pages-01.jpg)
+![](/media/projects/Espard/espard-pages-07.jpg)
+![](/media/projects/Espard/espard-pages-06.jpg)
+![](/media/projects/Espard/espard-pages-03.jpg)
+![](/media/projects/Espard/espard-pages-02.jpg)
 
 ### به اندازه‌ی ظرف شما
 
 طراحی واکنش‌گرا یا Responsive
 
 اسپارد کاملا انعطاف‌پذیر است و می‌تواند به شکل‌های مختلف در بیاید. پس اگر بخواهید در تبلت، لپ‌تاپ یا موبایل آن را تماشا کنید، راحت راحت خواهید بود و تجربه‌ی کاربری لذت‌بخشی خواهید داشت.
-![](https://garousian.ir/media/projects/Espard/espard-mobileview.jpg)
+![](/media/projects/Espard/espard-mobileview.jpg)
 [مشاهده وب‌سایت](https://www.espard.com/)

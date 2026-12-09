@@ -1,7 +1,7 @@
 ---
 title: طراحی فروشگاه اینترنتی کاسه کوزه
 subtitle: فروشگاه اینترنتی لوازم خانه و آشپزخانه
-cover: https://garousian.ir/media/projects/kasekooze/kasekooze_home_01.jpg
+cover: /media/projects/kasekooze/kasekooze_home_01.jpg
 website: http://kassekooze.com/
 order: 89
 featured: false
@@ -14,32 +14,32 @@ featured: false
 طراحی صفحه‌ی اول وب سایت
 
 صفحه‌ی اول وب‌ سایت در واقع ویترین فروشگاه است؛ پس باید تلاش می‌کردیم که این‌ صفحه را حسابی خوش‌رنگ و لعاب طراحی کنیم. از طرفی ویترین فروشگاه باید در همان نگاه اول نشان بدهد که قرار است با چه وسایلی سر و کار داشته باشیم، ما هم کاری کردیم که بخش‌های مختلف فروشگاه در صفحه‌ی اول خودشان را در کادربندی و رنگ‌ها و شکل‌های مختلف نشان بدهند و کاربر را به خوبی راهنمایی کنند.
-![](https://garousian.ir/media/projects/kasekooze/kasekooze_imac.jpg)
+![](/media/projects/kasekooze/kasekooze_imac.jpg)
 
 ### ساده‌تر از آب خوردن
 
 وقتی محصولی نظرتان را جلب می‌کند
 
 وقت خرید کردن که رسید، کافی‌ست یک دسته از محصولات را انتخاب کنید و از بین اجناسی که در آن دسته موجود است، آن‌ را که می‌خواهید بخرید، به سبد خریدتان اضافه کنید. به همین سادگی! چرا که همه‌چیز واضح و بزرگ و مشخص طراحی شده است، از اطلاعات محصول گرفته تا قیمت و دکمه‌ی اضافه کردن به سبد خرید.
-![](https://garousian.ir/media/projects/kasekooze/shop.png)
-![](https://garousian.ir/media/projects/kasekooze/slider.jpg)
+![](/media/projects/kasekooze/shop.png)
+![](/media/projects/kasekooze/slider.jpg)
 
 ### گشتی میان همه‌ی صفحات
 
 کاسه کوزه در یک نگاه
 
 می‌توانید تمام صفحات و تکه‌های مختلف سایت را این‌جا ببینید. ما در طراحی تمام قسمت‌ها تلاش‌مان را کرده‌ایم که به مخاطبان نشان بدهیم که چه‌قدر برای‌مان محترم و با ارزش‌‌اند و دوست داریم بهترین و راحت‌ترین تجربه‌ی کاربری را داشته باشند.
-![](https://garousian.ir/media/projects/kasekooze/kasekooze_g01.jpg)
-![](https://garousian.ir/media/projects/kasekooze/kasekooze_g02.jpg)
-![](https://garousian.ir/media/projects/kasekooze/kasekooze_g03.jpg)
-![](https://garousian.ir/media/projects/kasekooze/kasekooze_g04.jpg)
-![](https://garousian.ir/media/projects/kasekooze/kasekooze_g05.jpg)
-![](https://garousian.ir/media/projects/kasekooze/kasekooze_g06.jpg)
+![](/media/projects/kasekooze/kasekooze_g01.jpg)
+![](/media/projects/kasekooze/kasekooze_g02.jpg)
+![](/media/projects/kasekooze/kasekooze_g03.jpg)
+![](/media/projects/kasekooze/kasekooze_g04.jpg)
+![](/media/projects/kasekooze/kasekooze_g05.jpg)
+![](/media/projects/kasekooze/kasekooze_g06.jpg)
 
 ### هر اندازه که شما بخواهید
 
 طراحی واکنش‌گرا یا Responsive
 
 وب سایت کاسه کوزه به هر اندازه‌ای که شما بخواهید در می‌آید و خودش را با دستگاه‌های مختلف، چه لپ‌تاپ، چه تبلت و چه تلفن همراه به خوبی هماهنگ و هم‌اندازه می‌کند.
-![](https://garousian.ir/media/projects/kasekooze/kasekooze_responsive.jpg)
+![](/media/projects/kasekooze/kasekooze_responsive.jpg)
 [مشاهده وب‌سایت](http://kassekooze.com/)
